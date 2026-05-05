@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jobs – FB Logistics</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .job-listing {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      border-left: 4px solid var(--red);
+      padding: 36px;
+      margin-bottom: 28px;
+      transition: box-shadow .2s;
+    }
+    .job-listing:hover { box-shadow: var(--shadow-lg); }
+    .job-listing__header { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-bottom: 20px; flex-wrap: wrap; }
+    .job-listing__title { font-family: var(--font-head); font-size: 1.4rem; font-weight: 700; text-transform: uppercase; color: var(--navy); margin-bottom: 8px; }
+    .job-listing__meta { display: flex; gap: 16px; flex-wrap: wrap; }
+    .job-listing__badge { display: inline-flex; align-items: center; gap: 6px; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; padding: 5px 12px; border-radius: 2px; }
+    .job-listing__badge--fulltime { background: rgba(26,42,74,.08); color: var(--navy); }
+    .job-listing__badge--location { background: rgba(192,57,43,.08); color: var(--red); }
+    .job-listing__desc { color: var(--muted); line-height: 1.7; font-size: .95rem; margin-bottom: 20px; }
+    .job-listing__section-title { font-family: var(--font-head); font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--navy); margin: 20px 0 10px; }
+    .job-listing__list li { font-size: .9rem; color: var(--text); display: flex; gap: 10px; align-items: flex-start; margin-bottom: 6px; }
+    .job-listing__list li::before { content: '—'; color: var(--red); font-weight: 700; flex-shrink: 0; }
+    .apply-box { background: var(--grey); border-radius: 4px; padding: 24px; margin-top: 24px; }
+    .apply-box h4 { font-family: var(--font-head); font-size: 1rem; font-weight: 700; text-transform: uppercase; color: var(--navy); margin-bottom: 12px; }
+    .apply-box p { font-size: .9rem; color: var(--muted); line-height: 1.6; margin-bottom: 4px; }
+    .apply-box a { color: var(--red); font-weight: 600; }
+    .apply-box a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar__inner">
+      <div class="topbar__left">
+        <span class="topbar__info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.2 2 2 0 012.2 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.31 7.78a16 16 0 006.63 6.63l1.14-1.14a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>+32 2 427 60 04</span>
+        <span class="topbar__info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>sales@fblogistics.be</span>
+      </div>
+      <div class="topbar__right"><div class="lang-switch"><a href="#" class="active">UK</a><a href="#">NL</a><a href="#">FR</a></div></div>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar">
+  <div class="container">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo"><img src="logo-1.png" alt="FB Logistics" /></a>
+      <nav class="navbar__nav">
+        <a href="index.html">Home</a><a href="services.html">Services</a><a href="transport.html">Transport</a>
+        <a href="news.html">News</a><a href="about.html">Who Are We</a><a href="contact.html">Contact</a><a href="jobs.html" class="active">Jobs</a>
+      </nav>
+      <a href="contact.html" class="btn btn--red navbar__cta">Get a Quote</a>
+      <button class="navbar__hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav__close" id="mobileClose">&times;</div>
+  <a href="index.html">Home</a><a href="services.html">Services</a><a href="transport.html">Transport</a>
+  <a href="news.html">News</a><a href="about.html">Who Are We</a><a href="contact.html">Contact</a><a href="jobs.html">Jobs</a>
+</div>
+
+<section class="page-hero">
+  <div class="page-hero__bg"></div>
+  <div class="container page-hero__inner">
+    <div class="page-hero__eyebrow">Join the Team</div>
+    <h1 class="page-hero__title">Open <em>Positions</em></h1>
+    <div class="page-hero__breadcrumb"><a href="index.html">Home</a><span>/</span><span>Jobs</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div style="max-width:640px; margin-bottom:56px;">
+      <span class="tag fade-up">We're Hiring</span>
+      <div class="divider"></div>
+      <h2 class="section-title fade-up fade-up-delay-1">Build Your Career at FB Logistics</h2>
+      <p class="section-sub fade-up fade-up-delay-2">FB Logistics — an IATA/CEIV certified transport company — offers challenging, varied, and rewarding fulltime jobs in the world of transport and logistics. Join our driven and dynamic team.</p>
+    </div>
+
+    <!-- Job 1 -->
+    <div class="job-listing fade-up">
+      <div class="job-listing__header">
+        <div>
+          <div class="job-listing__title">CE Drivers (Code 95)</div>
+          <div class="job-listing__meta">
+            <span class="job-listing__badge job-listing__badge--fulltime">Fulltime</span>
+            <span class="job-listing__badge job-listing__badge--location">Brucargo – Brussels Airport</span>
+          </div>
+        </div>
+        <a href="mailto:Christophe.vdb@fblogistics.be" class="btn btn--red">Apply Now</a>
+      </div>
+      <div class="job-listing__desc">
+        Join our very driven and dynamic transport division with a pleasant working atmosphere. As a driver, you are the face of our company. You will expand your experience as a C/E driver across the Benelux region.
+      </div>
+      <div class="job-listing__section-title">Your Profile</div>
+      <ul class="job-listing__list">
+        <li>CE licence with professional competence code 95</li>
+        <li>Punctual, tidy, and customer-friendly</li>
+        <li>Able to handle internal and external clients correctly</li>
+        <li>Keen observation during loading and unloading</li>
+        <li>Team player who can step in for colleagues when needed</li>
+        <li>Neat and tidy truck — your vehicle is your business card</li>
+      </ul>
+      <div class="job-listing__section-title">What We Offer</div>
+      <ul class="job-listing__list">
+        <li>Attractive salary package</li>
+        <li>Euro 5 and Euro 6 tractor units — latest models</li>
+        <li>Representative work clothing</li>
+        <li>Well-organised routes</li>
+        <li>No night work</li>
+      </ul>
+      <div class="apply-box">
+        <h4>How to Apply</h4>
+        <p>Send your CV to: <a href="mailto:Christophe.vdb@fblogistics.be">Christophe.vdb@fblogistics.be</a></p>
+        <p>Attention: Mr. Christophe Vandenberghe – Branch Manager</p>
+        <p>Or by post: FB Logistics, Brussels Airport – Brucargo, Koninginastridlaan 722/1, 1830 Machelen</p>
+        <p style="margin-top:10px; font-size:.82rem; color:var(--muted);">A certificate of good conduct (attest van goed gedrag en zeden) must be included with your application.</p>
+      </div>
+    </div>
+
+    <!-- Job 2 placeholder -->
+    <div class="job-listing fade-up fade-up-delay-1">
+      <div class="job-listing__header">
+        <div>
+          <div class="job-listing__title">Warehouse Operator</div>
+          <div class="job-listing__meta">
+            <span class="job-listing__badge job-listing__badge--fulltime">Fulltime</span>
+            <span class="job-listing__badge job-listing__badge--location">Deerlijk / Courcelles</span>
+          </div>
+        </div>
+        <a href="mailto:info@fblogistics.be" class="btn btn--navy">Apply Now</a>
+      </div>
+      <div class="job-listing__desc">
+        We're looking for motivated warehouse operators to join our team at our Deerlijk and Courcelles sites. You'll be working in a fast-paced environment handling storage, sorting, and loading operations.
+      </div>
+      <div class="job-listing__section-title">Your Profile</div>
+      <ul class="job-listing__list">
+        <li>Experience in a warehouse or logistics environment</li>
+        <li>Forklift certificate is a plus</li>
+        <li>Accurate and detail-oriented</li>
+        <li>Flexible and able to work in a team</li>
+      </ul>
+      <div class="job-listing__section-title">What We Offer</div>
+      <ul class="job-listing__list">
+        <li>Competitive salary</li>
+        <li>Stable fulltime position in a growing company</li>
+        <li>Training opportunities</li>
+        <li>Pleasant working environment</li>
+      </ul>
+      <div class="apply-box">
+        <h4>How to Apply</h4>
+        <p>Send your CV to: <a href="mailto:info@fblogistics.be">info@fblogistics.be</a></p>
+        <p>For questions: +32 56 77 87 95 (Deerlijk) or +32 71 46 85 85 (Courcelles)</p>
+      </div>
+    </div>
+
+    <!-- Unsolicited application -->
+    <div style="background: var(--navy); border-radius:4px; padding:40px; text-align:center; margin-top:48px;" class="fade-up">
+      <span style="font-family:var(--font-head); font-size:.8rem; letter-spacing:.16em; text-transform:uppercase; color:rgba(255,255,255,.5);">Open Application</span>
+      <h3 style="font-family:var(--font-head); font-size:1.8rem; font-weight:800; color:var(--white); margin:12px 0 12px;">Don't See the Right Role?</h3>
+      <p style="color:rgba(255,255,255,.65); margin-bottom:28px; max-width:480px; margin-left:auto; margin-right:auto;">Send us your open application. We're always looking for motivated people to join our team.</p>
+      <a href="mailto:info@fblogistics.be" class="btn btn--outline">Send Open Application</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand"><img src="logo-1.png" alt="FB Logistics" /><p>Designing your transport and logistics solutions since 2005.</p><div class="footer__social"><a href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a><a href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a></div></div>
+      <div class="footer__col"><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="transport.html">Transport</a></li><li><a href="about.html">Who Are We</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><h4>Services</h4><ul><li><a href="services.html">Road Transport</a></li><li><a href="services.html">Cross Docking</a></li><li><a href="services.html">Pharma Transport</a></li><li><a href="services.html">Storage</a></li></ul></div>
+      <div class="footer__col"><h4>Contact</h4><ul class="footer__col-contact"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Brucargo 720/1, 1830 Machelen</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.2 2 2 0 012.2 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.31 7.78a16 16 0 006.63 6.63l1.14-1.14a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>+32 2 427 60 04</li></ul></div>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(255,255,255,.08); padding:20px 0;"><div class="container footer__bottom"><div class="footer__copyright">&copy; 2025 FB Logistics. All rights reserved.</div></div></div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

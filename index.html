@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FB Logistics – Designing Your Transport & Logistics Solution</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar__inner">
+      <div class="topbar__left">
+        <span class="topbar__info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.2 2 2 0 012.2 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.31 7.78a16 16 0 006.63 6.63l1.14-1.14a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+          +32 2 427 60 04
+        </span>
+        <span class="topbar__info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          sales@fblogistics.be
+        </span>
+        <span class="topbar__info">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Brussels Aircargo 720, 1830 Machelen
+        </span>
+      </div>
+      <div class="topbar__right">
+        <div class="lang-switch">
+          <a href="#" class="active">UK</a>
+          <a href="#">NL</a>
+          <a href="#">FR</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <img src="logo-1.png" alt="FB Logistics" />
+      </a>
+      <nav class="navbar__nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services</a>
+        <a href="transport.html">Transport</a>
+        <a href="news.html">News</a>
+        <a href="about.html">Who Are We</a>
+        <a href="contact.html">Contact</a>
+        <a href="jobs.html">Jobs</a>
+      </nav>
+      <a href="contact.html" class="btn btn--red navbar__cta">Get a Quote</a>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav__close" id="mobileClose">&times;</div>
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="transport.html">Transport</a>
+  <a href="news.html">News</a>
+  <a href="about.html">Who Are We</a>
+  <a href="contact.html">Contact</a>
+  <a href="jobs.html">Jobs</a>
+  <a href="contact.html" class="btn btn--red mobile-nav__cta">Get a Quote</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__bg"></div>
+  <div class="hero__overlay"></div>
+  <div class="container hero__inner">
+    <p class="hero__eyebrow">Transport Benelux &amp; International</p>
+    <h1 class="hero__title">Designing Your <em>Transport</em> &amp; Logistics Solution</h1>
+    <p class="hero__sub">IATA CEIV Pharma Certified. Based at Brussels Airport. Serving Benelux and Europe with precision, reliability, and 99.5% delivery performance.</p>
+    <div class="hero__actions">
+      <a href="services.html" class="btn btn--red">Our Services</a>
+      <a href="contact.html" class="btn btn--outline">Request a Quote</a>
+    </div>
+    <div class="hero__stats">
+      <div>
+        <div class="hero__stat-num"><span data-target="150">0</span>+</div>
+        <div class="hero__stat-label">Vehicles in Fleet</div>
+      </div>
+      <div>
+        <div class="hero__stat-num"><span data-target="30000">0</span>+</div>
+        <div class="hero__stat-label">m&sup2; Storage</div>
+      </div>
+      <div>
+        <div class="hero__stat-num">99.5%</div>
+        <div class="hero__stat-label">Delivery Performance</div>
+      </div>
+      <div>
+        <div class="hero__stat-num"><span data-target="100">0</span>+</div>
+        <div class="hero__stat-label">Employees</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero__badges">
+    <div class="hero__badge"><img src="ACCREDITED_AGENT.png" alt="IATA Accredited Agent" /></div>
+    <div class="hero__badge"><img src="SICAL_LOGISTE.png" alt="CEIV Pharma Certified" /></div>
+  </div>
+</section>
+
+<!-- SERVICES STRIP -->
+<section class="services-strip">
+  <div class="services-strip__grid">
+    <div class="services-strip__item fade-up">
+      <div class="services-strip__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+      </div>
+      <div class="services-strip__title">Road Transport</div>
+      <div class="services-strip__desc">A to B delivery across Benelux within 24 hours, with dedicated vehicles for your orders.</div>
+    </div>
+    <div class="services-strip__item fade-up fade-up-delay-1">
+      <div class="services-strip__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg>
+      </div>
+      <div class="services-strip__title">Cross Docking</div>
+      <div class="services-strip__desc">Secure platforms at multiple locations equipped with overhead cranes and forklifts up to 10T.</div>
+    </div>
+    <div class="services-strip__item fade-up fade-up-delay-2">
+      <div class="services-strip__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+      </div>
+      <div class="services-strip__title">Pharma Transport</div>
+      <div class="services-strip__desc">IATA CEIV Pharma certified. Bi-temp trailers with continuous temperature monitoring.</div>
+    </div>
+    <div class="services-strip__item fade-up fade-up-delay-3">
+      <div class="services-strip__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <div class="services-strip__title">Storage</div>
+      <div class="services-strip__desc">30,000+ m&sup2; across Brucargo, Deerlijk and Courcelles — with 24/7 camera surveillance.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+  <div class="container">
+    <div class="about__grid">
+      <div class="about__img-wrap fade-up">
+        <img src="transport.png" alt="FB Logistics Fleet" class="about__img-main" />
+        <img src="top-post-1-1.png" alt="FB Logistics Vans" class="about__img-accent" />
+        <div class="about__founded">
+          <div class="about__founded-year">2005</div>
+          <div class="about__founded-label">Founded</div>
+        </div>
+      </div>
+      <div class="about__content fade-up fade-up-delay-1">
+        <span class="tag">Who Are We</span>
+        <div class="divider"></div>
+        <h2 class="section-title">A Trusted Name in Belgian Logistics</h2>
+        <p class="section-sub">Founded in June 2005 by Patrick Boketi after more than 5 years in the sector, FB Logistics has built a strong position in the highly competitive Benelux transport market.</p>
+        <div class="about__mission">
+          <div class="about__mission-item">
+            <div class="about__mission-dot"></div>
+            <div class="about__mission-text">Clients include Schenker Logistics, TNT Express, UPS Belgium, CEVA Logistics and more.</div>
+          </div>
+          <div class="about__mission-item">
+            <div class="about__mission-dot"></div>
+            <div class="about__mission-text">IATA CEIV Pharma certified for pharmaceutical and temperature-controlled transport.</div>
+          </div>
+          <div class="about__mission-item">
+            <div class="about__mission-dot"></div>
+            <div class="about__mission-text">Fleet of 150+ vehicles from small vans to 44-ton semi-trailers, operating 24/7.</div>
+          </div>
+          <div class="about__mission-item">
+            <div class="about__mission-dot"></div>
+            <div class="about__mission-text">Three branches: Brucargo (Brussels Airport), Deerlijk and Courcelles.</div>
+          </div>
+        </div>
+        <div style="margin-top:32px; display:flex; gap:16px;">
+          <a href="about.html" class="btn btn--navy">Learn More</a>
+          <a href="contact.html" class="btn btn--outline-red">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-bar__grid">
+      <div class="stats-bar__item fade-up">
+        <div class="stats-bar__num"><span data-target="150">0</span><span>+</span></div>
+        <div class="stats-bar__label">Vehicles in Fleet</div>
+      </div>
+      <div class="stats-bar__item fade-up fade-up-delay-1">
+        <div class="stats-bar__num"><span data-target="3">0</span></div>
+        <div class="stats-bar__label">Branch Locations</div>
+      </div>
+      <div class="stats-bar__item fade-up fade-up-delay-2">
+        <div class="stats-bar__num"><span data-target="30000">0</span><span>+</span></div>
+        <div class="stats-bar__label">m&sup2; Storage Space</div>
+      </div>
+      <div class="stats-bar__item fade-up fade-up-delay-3">
+        <div class="stats-bar__num">99.5<span>%</span></div>
+        <div class="stats-bar__label">Delivery Performance</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES OVERVIEW -->
+<section class="section section--grey">
+  <div class="container">
+    <div style="text-align:center; max-width:640px; margin:0 auto 56px;">
+      <span class="tag fade-up">What We Do</span>
+      <div class="divider" style="margin:0 auto 16px;"></div>
+      <h2 class="section-title fade-up fade-up-delay-1">Complete Logistics Solutions</h2>
+      <p class="section-sub fade-up fade-up-delay-2" style="margin:0 auto;">From road transport to pharma-certified cold chain — we handle every stage of your supply chain with professionalism and flexibility.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-card__img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <div class="service-card__body">
+          <div class="service-card__num">01</div>
+          <div class="service-card__title">Road Transport</div>
+          <div class="service-card__desc">Our central Benelux location makes us the ideal partner for efficient, on-time road transport across the region and into Europe.</div>
+          <ul class="service-card__list">
+            <li>A to B delivery within 24 hours</li>
+            <li>Special and dedicated transport</li>
+            <li>Daily service in European cities</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card fade-up fade-up-delay-1">
+        <div class="service-card__img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg>
+        </div>
+        <div class="service-card__body">
+          <div class="service-card__num">02</div>
+          <div class="service-card__title">Cross Docking</div>
+          <div class="service-card__desc">Multiple secure logistics platforms with state-of-the-art handling equipment for efficient loading and unloading operations.</div>
+          <ul class="service-card__list">
+            <li>Platforms at Brucargo, Deerlijk, Courcelles</li>
+            <li>Overhead cranes and forklifts up to 10T</li>
+            <li>6 safe loading/unloading docks at Brucargo</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card fade-up fade-up-delay-2">
+        <img src="transport.png" alt="Pharma Transport" class="service-card__img" />
+        <div class="service-card__body">
+          <div class="service-card__num">03</div>
+          <div class="service-card__title">Pharma Transport</div>
+          <div class="service-card__desc">IATA CEIV Pharma certified trucking for pharmaceutical and temperature-controlled shipments. GDP-trained drivers and staff.</div>
+          <ul class="service-card__list">
+            <li>Bi-temp controlled trailers</li>
+            <li>Continuous temperature monitoring</li>
+            <li>GDP-trained drivers and office staff</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-card__img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <div class="service-card__body">
+          <div class="service-card__num">04</div>
+          <div class="service-card__title">Storage</div>
+          <div class="service-card__desc">More than 30,000 m&sup2; of storage space — indoors and outdoors — with 24/7 alarm and camera surveillance at all sites.</div>
+          <ul class="service-card__list">
+            <li>2,500 m&sup2; at Brucargo (customs warehouses)</li>
+            <li>900 m&sup2; in Deerlijk (Kortrijk region)</li>
+            <li>Courcelles facility in Wallonia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card fade-up fade-up-delay-1">
+        <div class="service-card__img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div class="service-card__body">
+          <div class="service-card__num">05</div>
+          <div class="service-card__title">Value-Added Logistics</div>
+          <div class="service-card__desc">Beyond storage, we handle all the operations your goods need before dispatch — efficiently managed within our facilities.</div>
+          <ul class="service-card__list">
+            <li>Selection, packaging and labelling</li>
+            <li>Sorting and just-in-time dispatch</li>
+            <li>Inter-dock zones with experienced warehousemen</li>
+          </ul>
+        </div>
+      </div>
+      <div class="service-card fade-up fade-up-delay-2">
+        <div class="service-card__img-placeholder">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        </div>
+        <div class="service-card__body">
+          <div class="service-card__num">06</div>
+          <div class="service-card__title">Customer Service</div>
+          <div class="service-card__desc">24/7 availability, dedicated follow-up and targeted solutions to every request. Your satisfaction drives our constant improvement.</div>
+          <ul class="service-card__list">
+            <li>Available 24 hours a day, 7 days a week</li>
+            <li>99.5% average delivery performance</li>
+            <li>Tailor-made solutions for each client</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK QUOTE -->
+<section class="section section--navy">
+  <div class="container">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center;">
+      <div class="fade-up">
+        <span class="tag">Quick Quote</span>
+        <div class="divider"></div>
+        <h2 class="section-title">Need a Transport or Logistics Quote?</h2>
+        <p class="section-sub">Fill in the form and our team will get back to you as soon as possible. We're here to design the right solution for your needs.</p>
+        <div style="margin-top:28px; display:flex; flex-direction:column; gap:12px;">
+          <div style="display:flex; gap:12px; align-items:center; color:rgba(255,255,255,.7); font-size:.9rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Fast response guaranteed
+          </div>
+          <div style="display:flex; gap:12px; align-items:center; color:rgba(255,255,255,.7); font-size:.9rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Tailor-made solutions
+          </div>
+          <div style="display:flex; gap:12px; align-items:center; color:rgba(255,255,255,.7); font-size:.9rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Available 24/7
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-1">
+        <form id="quoteForm" style="background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:4px; padding:36px;">
+          <div class="form-row">
+            <div class="form-group">
+              <label style="color:rgba(255,255,255,.6);">First Name</label>
+              <input type="text" placeholder="Patrick" required style="background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.15); color:#fff;" />
+            </div>
+            <div class="form-group">
+              <label style="color:rgba(255,255,255,.6);">Company</label>
+              <input type="text" placeholder="Company name" required style="background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.15); color:#fff;" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label style="color:rgba(255,255,255,.6);">Email</label>
+            <input type="email" placeholder="name@company.com" required style="background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.15); color:#fff;" />
+          </div>
+          <div class="form-group">
+            <label style="color:rgba(255,255,255,.6);">Service Needed</label>
+            <select required style="background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.15); color:rgba(255,255,255,.8);">
+              <option value="">Select a service...</option>
+              <option>Road Transport</option>
+              <option>Cross Docking</option>
+              <option>Pharma Transport</option>
+              <option>Storage</option>
+              <option>Value-Added Logistics</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label style="color:rgba(255,255,255,.6);">Message</label>
+            <textarea placeholder="Describe your transport or storage needs..." rows="3" style="background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.15); color:#fff;"></textarea>
+          </div>
+          <button type="submit" class="btn btn--red" style="width:100%; justify-content:center;">Request Quote</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section">
+  <div class="container" style="text-align:center;">
+    <span class="tag fade-up">Certified & Accredited</span>
+    <div class="divider" style="margin:0 auto 16px;" ></div>
+    <h2 class="section-title fade-up fade-up-delay-1" style="margin-bottom:40px;">Industry Certifications</h2>
+    <div class="certs-row" style="justify-content:center;">
+      <div class="cert-item fade-up fade-up-delay-1">
+        <img src="ACCREDITED_AGENT.png" alt="IATA Accredited Agent" />
+        <p>IATA Accredited Agent</p>
+      </div>
+      <div class="cert-item fade-up fade-up-delay-2">
+        <img src="SICAL_LOGISTE.png" alt="CEIV Pharma Certified" />
+        <p>CEIV Pharma Certified</p>
+      </div>
+    </div>
+    <p class="section-sub fade-up" style="margin:32px auto 0; text-align:center;">IATA CEIV Pharma certification helps the industry improve the transport and handling of pharmaceutical products to the highest standard.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="logo-1.png" alt="FB Logistics" />
+        <p>Designing your transport and logistics solutions since 2005. Based at Brussels Airport, serving Benelux and Europe.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="transport.html">Transport</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="about.html">Who Are We</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Road Transport</a></li>
+          <li><a href="services.html">Cross Docking</a></li>
+          <li><a href="services.html">Pharma Transport</a></li>
+          <li><a href="services.html">Storage</a></li>
+          <li><a href="services.html">Value-Added Logistics</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contacts</h4>
+        <ul class="footer__col-contact">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Brucargo 720/1, 1830 Machelen
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.2 2 2 0 012.2 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.31 7.78a16 16 0 006.63 6.63l1.14-1.14a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+            +32 2 427 60 04
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@fblogistics.be
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(255,255,255,.08); padding:20px 0;">
+    <div class="container">
+      <div class="footer__bottom">
+        <div class="footer__copyright">&copy; 2025 FB Logistics. All rights reserved.</div>
+        <div style="font-size:.82rem; color:rgba(255,255,255,.3);">Transport Benelux &amp; International</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
